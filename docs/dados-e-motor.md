@@ -1,6 +1,6 @@
 # Contrato entre o motor e os dados
 
-Proposta, a validar na etapa 1 do plano. O motor é o plugin; os dados são de cada dev.
+Implementado no hub pessoal em 06/11 (etapa 1 do plano, módulo `scripts/lib/hubdados.py`). O motor é o plugin; os dados são de cada dev.
 
 ## O que é motor (neste repositório)
 
@@ -12,7 +12,8 @@ Atividades, chamados, entregas, pegada, registros de sessão, cache de subagente
 
 ## Onde ficam os dados
 
-- Pasta de dados: variável de ambiente `SPRINT_HUB_DADOS`; se não existir, `~/.sprint-hub/dados`.
+- Pasta de dados, nesta ordem: variável de ambiente `SPRINT_HUB_DADOS`; senão a chave `dados` de `~/.sprint-hub/config.json` (caminho trocável por `SPRINT_HUB_CONFIG`); senão **modo legado**: os dados ficam dentro do próprio hub (`atividades/`, `chamados/`, `.claude/registro/`), que é o comportamento de hoje.
+- No plugin instalado, o `/hub-init` grava `dados` na configuração (padrão proposto: `~/.sprint-hub/dados`). Esse padrão ainda não existe no código do hub pessoal.
 - Configuração do dev: `~/.sprint-hub/config.json`, criada pelo `/hub-init` a partir de `plugins/sprint-hub/exemplo.config.json` (site do Jira, campos, fluxos, projetos).
 - Credenciais: no cofre do sistema (no Windows, Credential Manager). Nunca em arquivo.
 
@@ -24,7 +25,7 @@ Atividades, chamados, entregas, pegada, registros de sessão, cache de subagente
   atividades/avulsas/<CHAVE>/...
   chamados/<CHAVE>/notas.md
   entregas/<id>.json
-  registro/{sessoes.jsonl, agentes.jsonl, hooks-erros.log}
+  registro/{sessoes.jsonl, agentes.jsonl, hooks-erros.log, tempo.json, atividade-ativa.json}
 ```
 
 ## Regras

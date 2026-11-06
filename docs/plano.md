@@ -6,7 +6,7 @@ Decisão de ordem: o empacotamento só começa depois do veredito do piloto da B
 
 | # | Etapa | Entrega | Aceite |
 |---|---|---|---|
-| 1 | Separar dados e motor no hub pessoal | Hooks, comandos e relatório lêem a pasta de dados de uma configuração (ver `dados-e-motor.md`) | `test_hooks.py` passa com a pasta de dados fora do repositório |
+| 1 | Separar dados e motor no hub pessoal (feito em 06/11, 20 testes passam) | Hooks, comandos e relatório lêem a pasta de dados de uma configuração (ver `dados-e-motor.md`) | `test_hooks.py` passa com a pasta de dados fora do repositório |
 | 2 | Tirar o que é do dev do código | Sem `C:\repo`, sem lista fixa de projetos, sem `classId` em scripts | Busca por caminhos de máquina e IDs no código não acha nada |
 | 3 | Copiar o motor para `plugins/sprint-hub/` | `hooks/hooks.json`, comandos, agentes e scripts usando `${CLAUDE_PLUGIN_ROOT}` | Plugin carrega num projeto vazio sem erro |
 | 4 | Comando de instalação (`/hub-init`) | Cria a pasta de dados, a configuração a partir de um exemplo e as chaves de gestão; confere dependências | Dev novo roda o comando e consegue `/atividade <chave>` |
