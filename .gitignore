@@ -1,0 +1,9 @@
+# Dados e credenciais nunca entram neste repositório (ver docs/dados-e-motor.md)
+.env
+*.env
+dados/
+*.jsonl
+*.log
+__pycache__/
+node_modules/
+.claude/settings.local.json
