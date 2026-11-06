@@ -26,7 +26,12 @@ Atividades, chamados, entregas, pegada, registros de sessão, cache de subagente
   chamados/<CHAVE>/notas.md
   entregas/<id>.json
   registro/{sessoes.jsonl, agentes.jsonl, hooks-erros.log, tempo.json, atividade-ativa.json}
+  erros/{sydle-fila.json, rpa-erros.json}
 ```
+
+## Configuração do dev (`~/.sprint-hub/config.json`)
+
+Chaves lidas pelo motor: `dados` (pasta de dados), `responsavel` (nome nas notas novas; sem ele vale o `git config user.name`) e `termosPessoais` (lista de termos que não podem aparecer no código compartilhável; o `auditar_portabilidade.py` usa). No hub pessoal essas chaves também podem estar no `hub.config.json`.
 
 ## Regras
 
