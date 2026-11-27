@@ -1,0 +1,144 @@
+{
+  "responsavel": "",
+  "termosPessoais": [],
+  "pastasDeProjeto": [],
+  "jira": {
+    "site": "",
+    "cloudId": "",
+    "campos": {
+      "sprint": "",
+      "pontos": "",
+      "epico": "",
+      "identificadorObjetoSydle": "",
+      "descricaoAtendimento": "",
+      "impacto": "",
+      "dataAgendamento": "",
+      "lgpd": {
+        "inclusaoDadosPessoais": "",
+        "mudancaDadosPessoais": "",
+        "saidaDadosPessoais": ""
+      },
+      "sistema": "",
+      "projetoCorporativo": ""
+    },
+    "projetos": {
+      "GDP": {
+        "nome": "",
+        "tipo": "",
+        "quadro": 1,
+        "tipos": [],
+        "fluxo": {
+          "Tarefas pendentes": "",
+          "Em andamento": "",
+          "Impedimento": "",
+          "Testando": "",
+          "Em Homologação": "",
+          "Testando QA": "",
+          "Sybox Produção": "",
+          "Concluído": ""
+        },
+        "projetoPorEpico": {
+          "GDP-3091": "",
+          "GDP-2993": ""
+        },
+        "projetoPadrao": "",
+        "epicos": {
+          "GDP-78": "",
+          "GDP-79": "",
+          "GDP-80": "",
+          "GDP-81": "",
+          "GDP-82": "",
+          "GDP-83": "",
+          "GDP-84": "",
+          "GDP-85": "",
+          "GDP-86": "",
+          "GDP-87": "",
+          "GDP-100": "",
+          "GDP-113": "",
+          "GDP-255": "",
+          "GDP-256": "",
+          "GDP-257": "",
+          "GDP-258": "",
+          "GDP-260": "",
+          "GDP-304": "",
+          "GDP-385": "",
+          "GDP-557": "",
+          "GDP-639": "",
+          "GDP-849": "",
+          "GDP-850": "",
+          "GDP-917": "",
+          "GDP-985": "",
+          "GDP-1356": "",
+          "GDP-1389": "",
+          "GDP-1513": "",
+          "GDP-1543": "",
+          "GDP-1705": "",
+          "GDP-1946": "",
+          "GDP-2149": "",
+          "GDP-2402": "",
+          "GDP-2452": "",
+          "GDP-2713": "",
+          "GDP-2714": "",
+          "GDP-2778": "",
+          "GDP-2921": "",
+          "GDP-2993": "",
+          "GDP-3091": "",
+          "GDP-3112": "",
+          "GDP-3113": "",
+          "GDP-3114": "",
+          "GDP-3115": "",
+          "GDP-3116": "",
+          "GDP-3117": "",
+          "GDP-3118": "",
+          "GDP-3594": "",
+          "GDP-3646": "",
+          "GDP-3654": "",
+          "GDP-3792": "",
+          "GDP-3794": "",
+          "GDP-3799": "",
+          "GDP-4192": "",
+          "GDP-4205": "",
+          "GDP-4360": "",
+          "GDP-4499": ""
+        }
+      },
+      "GDAG": {
+        "nome": "",
+        "tipo": "",
+        "tipos": [],
+        "resumo": "",
+        "fechamento": [],
+        "fluxo": {
+          "Em aberto": "",
+          "Em atendimento": "",
+          "Análise agendada": "",
+          "Pendente usuário": "",
+          "Pendente fornecedor": "",
+          "Concluído": ""
+        },
+        "projetoPadrao": "",
+        "consultas": {
+          "meus": "",
+          "fila": ""
+        },
+        "vinculoPorEpico": {
+          "campo": "",
+          "rpa": "",
+          "observacao": ""
+        }
+      }
+    },
+    "foraDoEscopo": []
+  },
+  "pastas": {
+    "atividade": "",
+    "chamado": "",
+    "observacao": ""
+  },
+  "credenciais": {
+    "sydleMcp": "",
+    "jiraScripts": "",
+    "atlassianMcp": ""
+  },
+  "dados": "~/.hub-cbm/dados"
+}

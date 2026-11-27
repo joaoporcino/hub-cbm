@@ -1,0 +1,98 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/jira/jira.py atividades:*)",
+      "Bash(python scripts/jira/jira.py chamados:*)",
+      "Bash(python scripts/jira/jira.py atividade:*)",
+      "Bash(python scripts/jira/jira.py pull:*)",
+      "Bash(python scripts/jira/jira.py plano:*)",
+      "Bash(python scripts/jira/jira.py feito:*)",
+      "Bash(python scripts/jira/jira.py pendentes:*)"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/vincular_sessao.py\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/medir_tempo.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/medir_tempo.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__sydle-(dev|hom|prd)__sydle_(create|update|patch|delete|bulk_create|bulk_update|execute_method|draft|content_replace_chunk|start_process|fire_event|attend_task|complete_task|return_task|transfer_task)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/exigir_atividade.py\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__sydle-(dev|hom|prd)__sydle_(draft|content_replace_chunk)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/guarda_skill.py\" checar",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp__sydle-(dev|hom|prd)__sydle_(create|update|patch|delete|bulk_create|bulk_update|execute_method|draft|content_replace_chunk|start_process|fire_event|attend_task|complete_task|return_task|transfer_task)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/registrar_sydle.py\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Skill|Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/guarda_skill.py\" marcar",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/hooks/guarda_skill.py\" resetar",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

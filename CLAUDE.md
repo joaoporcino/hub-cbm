@@ -1,10 +1,10 @@
-# sprint-harness
+# hub-cbm
 
-Plugin do Claude Code para acompanhar o trabalho das IAs nas sprints. Repositório próprio, separado do `claude-harness` (que fica com as skills Sydle, BotCity e MCPs do time).
+Motor do Claude Code para acompanhar o trabalho das IAs nas sprints. Repositório próprio, separado do `claude-harness` (que fica com as skills Sydle, BotCity e MCPs do time).
 
 ## Regras do projeto
 
-- Este repositório será compartilhado: nada pessoal ou sigiloso. Sem caminhos como `C:\repo\...` ou `C:\Users\...`, sem matrícula, e-mail pessoal, token ou senha. Use caminhos relativos, `${CLAUDE_PLUGIN_ROOT}`, `$CLAUDE_PROJECT_DIR` e `~`.
+- Este repositório será compartilhado: nada pessoal ou sigiloso. Sem caminhos como `C:\repo\...` ou `C:\Users\...`, sem matrícula, e-mail pessoal, token ou senha. Use caminhos relativos, `$CLAUDE_PROJECT_DIR` e `~`.
 - Sem dados reais em exemplos e testes: nada de nomes de colaboradores, CPF, IDs do tenant ou de produção. Use valores fictícios.
 - Os dados de cada dev (notas, registros, pegada, credenciais) ficam fora do repositório. O contrato está em `docs/dados-e-motor.md`.
 - Os hooks nunca bloqueiam a ferramenta por erro próprio, mas registram a falha em um log. Todo hook novo tem teste.
